@@ -35,7 +35,7 @@ title: Home
   Ruiting Liang, Samuel Dyson, Rina Foygel Barber, and Daniel E. Holz. [arXiv:2512.17372](https://arxiv.org/abs/2512.17372)
 
 - **[Assumption-free stability for ranking problems](https://openreview.net/pdf?id=Z4oIsrGqek)** <br>
-  Ruiting Liang, Jake A. Soloff, Rina Foygel Barber, and Rebecca Willett. _Transactions on Machine Learning Research_. [arXiv:2506.02257](https://arxiv.org/abs/2506.02257)
+  Ruiting Liang, Jake A. Soloff, Rina Foygel Barber, and Rebecca Willett. _Transactions on Machine Learning Research_ (J2C Certification). [arXiv:2506.02257](https://arxiv.org/abs/2506.02257)
 
 - **[Conformal prediction after data-dependent model selection](https://www.tandfonline.com/doi/full/10.1080/01621459.2026.2663588)** <br>
   Ruiting Liang, Wanrong Zhu, and Rina Foygel Barber. _Journal of the American Statistical Association (to appear)_. [arXiv:2408.07066](https://arxiv.org/abs/2408.07066)
